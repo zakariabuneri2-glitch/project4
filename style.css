@@ -1,0 +1,736 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f5f5f5;
+      color: #11101b;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .page {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: #fff;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+
+    /* HEADER */
+
+    header {
+      height: 48px;
+      padding: 0 7.8%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      z-index: 2;
+    }
+
+    .logo {
+      font-family: 'Allura', cursive;
+      font-size: 18px;
+      color: #111;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #111;
+      font-size: 10px;
+      font-weight: 500;
+    }
+
+    .contact-btn {
+      background: #304bff;
+      color: white;
+      padding: 11px 19px;
+      border-radius: 25px;
+      font-size: 10px;
+      text-decoration: none;
+    }
+
+    /* HERO SECTION */
+
+    .hero {
+      min-height: 420px;
+      text-align: center;
+      position: relative;
+      padding-top: 100px;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: -100px -100px 30px;
+      background:
+        repeating-radial-gradient(
+          ellipse at 10% 45%,
+          transparent 0px,
+          transparent 19px,
+          rgba(190, 200, 255, .35) 20px,
+          transparent 21px
+        );
+      transform: rotate(-12deg);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 56px);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      font-size: 15px;
+      font-weight: 300;
+      line-height: 1.6;
+      color: #55515e;
+      margin-top: 10px;
+    }
+
+    .social-links {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .social-links a {
+      color: #304bff;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 500;
+      background: #fff;
+      border-radius: 50%;
+      width: 25px;
+      height: 25px;
+      display: grid;
+      place-items: center;
+    }
+
+    /* PROJECTS */
+
+    .projects {
+      width: 84%;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .featured-project {
+      height: 350px;
+      background: #190b43;
+      border-radius: 17px;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-evenly;
+      padding: 25px;
+      gap: 20px;
+    }
+
+    /* PHONE MOCKUP */
+
+    .phone-area {
+      width: 48%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .purple-circle {
+      position: absolute;
+      width: 260px;
+      height: 260px;
+      background: #b95cff;
+      border-radius: 50%;
+    }
+
+    .phone {
+      width: 115px;
+      height: 260px;
+      border: 4px solid #17151d;
+      border-radius: 17px;
+      background: #100d28;
+      z-index: 1;
+      padding: 9px 6px;
+      color: white;
+      box-shadow: 0 4px 10px #0005;
+    }
+
+    .phone-top {
+      font-size: 7px;
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .phone h5 {
+      color: #ff963f;
+      font-size: 9px;
+      margin-bottom: 8px;
+    }
+
+    .phone-tabs {
+      display: flex;
+      justify-content: space-between;
+      font-size: 6px;
+      padding: 5px 2px;
+      border-radius: 5px;
+      background: #292044;
+    }
+
+    .food-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin-top: 13px;
+    }
+
+    .food-item {
+      background: #292044;
+      padding: 7px 3px;
+      text-align: center;
+      border-radius: 5px;
+      font-size: 7px;
+    }
+
+    .food-item span {
+      font-size: 19px;
+      display: block;
+    }
+
+    .featured-info {
+      width: 45%;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #f68b45;
+      color: white;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 9px;
+      margin-bottom: 13px;
+    }
+
+    .featured-info h2 {
+      font-size: 29px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .featured-info p {
+      font-size: 11px;
+      font-weight: 400;
+      line-height: 1.6;
+    }
+
+    /* TWO PROJECT CARDS */
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      margin-top: 25px;
+    }
+
+    .project-card {
+      height: 350px;
+      padding: 25px;
+      border-radius: 15px;
+      overflow: hidden;
+    }
+
+    .eco-card {
+      background: #cff8f6;
+    }
+
+    .mart-card {
+      background: #242424;
+      color: white;
+    }
+
+    .project-visual {
+      height: 210px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .eco-circle {
+      position: absolute;
+      width: 180px;
+      height: 180px;
+      background: #18c9ad;
+      border-radius: 50%;
+    }
+
+    .eco-phone {
+      position: relative;
+      z-index: 1;
+      width: 115px;
+      height: 220px;
+      border: 4px solid #111;
+      border-radius: 16px;
+      background: white;
+      transform: rotate(11deg);
+      overflow: hidden;
+      padding: 10px 5px;
+      box-shadow: 0 5px 10px #0003;
+    }
+
+    .eco-phone-top {
+      background: #16c9ae;
+      color: white;
+      padding: 5px;
+      font-size: 7px;
+    }
+
+    .map-area {
+      height: 110px;
+      margin-top: 7px;
+      background:
+        linear-gradient(35deg, transparent 40%, #20a7ef 41%, transparent 43%),
+        linear-gradient(-30deg, transparent 45%, #20a7ef 46%, transparent 48%),
+        #f3f5f4;
+      position: relative;
+    }
+
+    .map-area::after {
+      content: "📍  📍";
+      position: absolute;
+      top: 35px;
+      left: 15px;
+      font-size: 16px;
+    }
+
+    .mart-visual {
+      height: 210px;
+      border-radius: 15px;
+      background: #080808;
+      padding: 30px 20px;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .mart-visual::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, #333, #080808);
+      opacity: .5;
+    }
+
+    .mart-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .mart-content h3 {
+      font-size: 23px;
+      font-weight: 300;
+      line-height: 1.1;
+      margin-top: 15px;
+    }
+
+    .mart-content p {
+      font-size: 9px;
+      margin-top: 15px;
+    }
+
+    .project-card .tag {
+      font-size: 8px;
+      padding: 5px 10px;
+      margin: 0 0 10px;
+    }
+
+    .project-card h2 {
+      font-size: 25px;
+      font-weight: 600;
+      margin-bottom: 7px;
+    }
+
+    .project-card > p {
+      font-size: 10px;
+    }
+
+    /* THANK YOU SECTION */
+
+    .thank-section {
+      width: 84%;
+      max-width: 1000px;
+      min-height: 390px;
+      margin: 55px auto 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 35px;
+    }
+
+    .thank-content {
+      width: 55%;
+    }
+
+    .thank-content h2 {
+      font-size: 42px;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .small-text {
+      font-size: 10px;
+      margin-bottom: 35px;
+    }
+
+    .thank-content .message {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    .primary-btn {
+      display: inline-block;
+      background: #304bff;
+      color: white;
+      text-decoration: none;
+      padding: 13px 23px;
+      border-radius: 30px;
+      font-size: 10px;
+      transition: .3s;
+    }
+
+    .primary-btn:hover {
+      background: #190b43;
+      transform: translateY(-3px);
+    }
+
+    /* PORTRAIT */
+
+    .portrait {
+      width: 40%;
+      height: 350px;
+      border-radius: 17px;
+      object-fit: cover;
+      object-position: center;
+      filter: grayscale(100%);
+    }
+
+    /* FOOTER */
+
+    footer {
+      width: 84%;
+      max-width: 1000px;
+      margin: 0 auto;
+      border-top: 1px solid #eee;
+      padding: 20px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #aaa;
+      font-size: 9px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 15px;
+    }
+
+    .footer-links a {
+      color: #999;
+      text-decoration: none;
+    }
+
+    /* RESPONSIVE DESIGN */
+
+    @media (max-width: 600px) {
+
+      header {
+        height: 55px;
+        padding: 0 7%;
+      }
+
+      .logo {
+        font-size: 16px;
+      }
+
+      nav {
+        gap: 12px;
+      }
+
+      nav a {
+        font-size: 8px;
+      }
+
+      .contact-btn {
+        padding: 8px 13px;
+        font-size: 8px;
+      }
+
+      .hero {
+        min-height: 161px;
+        padding-top: 20px;
+      }
+
+      .hero h1 {
+        font-size: 27px;
+      }
+
+      .hero p {
+        font-size: 9px;
+        line-height: 1.5;
+        margin-top: 4px;
+      }
+
+      .social-links {
+        margin-top: 9px;
+        gap: 7px;
+      }
+
+      .social-links a {
+        width: 18px;
+        height: 18px;
+        font-size: 8px;
+      }
+
+      .projects {
+        width: 84%;
+      }
+
+      .featured-project {
+        height: 215px;
+        border-radius: 10px;
+        padding: 12px;
+        gap: 5px;
+      }
+
+      .phone-area {
+        width: 53%;
+      }
+
+      .purple-circle {
+        width: 140px;
+        height: 140px;
+      }
+
+      .phone {
+        width: 67px;
+        height: 140px;
+        border-width: 2px;
+        border-radius: 10px;
+        padding: 5px 3px;
+      }
+
+      .phone-top {
+        font-size: 5px;
+        margin-bottom: 6px;
+      }
+
+      .phone h5 {
+        font-size: 5px;
+        margin-bottom: 4px;
+      }
+
+      .phone-tabs {
+        font-size: 4px;
+        padding: 3px 1px;
+      }
+
+      .food-grid {
+        gap: 3px;
+        margin-top: 6px;
+      }
+
+      .food-item {
+        padding: 3px 1px;
+        font-size: 4px;
+      }
+
+      .food-item span {
+        font-size: 11px;
+      }
+
+      .featured-info {
+        width: 45%;
+      }
+
+      .tag {
+        font-size: 5px;
+        padding: 3px 7px;
+        margin-bottom: 6px;
+      }
+
+      .featured-info h2 {
+        font-size: 15px;
+        margin-bottom: 5px;
+      }
+
+      .featured-info p {
+        font-size: 6px;
+      }
+
+      .project-grid {
+        gap: 16px;
+        margin-top: 15px;
+      }
+
+      .project-card {
+        height: 215px;
+        padding: 14px;
+        border-radius: 10px;
+      }
+
+      .project-visual {
+        height: 135px;
+      }
+
+      .eco-circle {
+        width: 112px;
+        height: 112px;
+      }
+
+      .eco-phone {
+        width: 62px;
+        height: 132px;
+        border-width: 2px;
+        border-radius: 9px;
+        padding: 5px 3px;
+      }
+
+      .eco-phone-top {
+        font-size: 4px;
+        padding: 3px;
+      }
+
+      .map-area {
+        height: 65px;
+      }
+
+      .map-area::after {
+        font-size: 9px;
+        top: 20px;
+        left: 8px;
+      }
+
+      .mart-visual {
+        height: 135px;
+        padding: 18px 10px;
+        border-radius: 9px;
+      }
+
+      .mart-content h3 {
+        font-size: 12px;
+        margin-top: 10px;
+      }
+
+      .mart-content p {
+        font-size: 5px;
+        margin-top: 8px;
+      }
+
+      .project-card .tag {
+        font-size: 5px;
+        padding: 3px 6px;
+        margin-bottom: 5px;
+      }
+
+      .project-card h2 {
+        font-size: 15px;
+        margin-bottom: 4px;
+      }
+
+      .project-card > p {
+        font-size: 6px;
+        white-space: nowrap;
+      }
+
+      .thank-section {
+        width: 84%;
+        min-height: 190px;
+        margin: 32px auto 25px;
+        gap: 12px;
+        align-items: center;
+      }
+
+      .thank-content {
+        width: 57%;
+      }
+
+      .thank-content h2 {
+        font-size: 20px;
+      }
+
+      .small-text {
+        font-size: 5px;
+        margin-bottom: 18px;
+      }
+
+      .thank-content .message {
+        font-size: 9px;
+        line-height: 1.5;
+        margin-bottom: 15px;
+      }
+
+      .primary-btn {
+        font-size: 5px;
+        padding: 7px 12px;
+      }
+
+      .portrait {
+        width: 40%;
+        height: 144px;
+        border-radius: 9px;
+      }
+
+      footer {
+        width: 84%;
+        padding: 12px 0;
+        font-size: 5px;
+      }
+
+      .footer-links {
+        gap: 8px;
+      }
+    }
+
+    @media (max-width: 350px) {
+      .projects,
+      .thank-section,
+      footer {
+        width: 90%;
+      }
+
+      .project-grid {
+        gap: 10px;
+      }
+
+      .project-card {
+        padding: 10px;
+      }
+
+      .project-card > p {
+        font-size: 5px;
+      }
+
+      .thank-content .message {
+        font-size: 8px;
+      }
+    }
